@@ -20,7 +20,7 @@ Alchemy rest client *does not*
 
 	
 		@GET
-			@PATH("/history")
+		@PATH("/history")
 		public CommitInfo getHistory(String objectURI) {
 			....
 		}
